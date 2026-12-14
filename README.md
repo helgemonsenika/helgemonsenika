@@ -62,7 +62,7 @@ Andre maler og hjelpemidler for Søk & Vis:
 - [IKA-Design-Manual-](https://github.com/helgemonsenika/IKA-Design-Manual-)
 - 🔒 [nb-arkiv-mcp](https://github.com/helgemonsenika/nb-arkiv-mcp)
 - 🔒 [omsorgsveilederen](https://github.com/helgemonsenika/omsorgsveilederen) – app for omsorgsveileder
-- 🔒 [dwg-flattenator](https://github.com/helgemonsenika/dwg-flattenator)
+- 🔒 [dwg-flattenator](https://github.com/helgemonsenika/dwg-flattenator) – henter ut all informasjon fra en DWG-fil og lager PDF av så mange lag en vil
 - 🔒 [Parkering-stavanger](https://github.com/helgemonsenika/Parkering-stavanger) – parkeringshus med ledige plasser i Stavanger
 - 🔒 [repos](https://github.com/helgemonsenika/repos)
 - 🔒 [SQL](https://github.com/helgemonsenika/SQL)
