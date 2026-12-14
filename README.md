@@ -14,9 +14,9 @@ demopakke har oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøre
 | 🔒 [sokvis-mal-familia](https://github.com/helgemonsenika/sokvis-mal-familia) | Visma Familia, barnevern | [demo-1](https://github.com/helgemonsenika/sokvis-mal-familia/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-compilo](https://github.com/helgemonsenika/sokvis-mal-compilo) | Compilo, kvalitetssystem | [demo-1](https://github.com/helgemonsenika/sokvis-mal-compilo/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-socio](https://github.com/helgemonsenika/sokvis-mal-socio) | Socio, sosialtjenesten i NAV | [demo-1](https://github.com/helgemonsenika/sokvis-mal-socio/releases/tag/demo-1) |
-| 🔒 [kdrs-rfk-qmpluss-avvik](https://github.com/helgemonsenika/kdrs-rfk-qmpluss-avvik) | QMPluss, avvik | – |
-| 🔒 [kdrs-vigo](https://github.com/helgemonsenika/kdrs-vigo) | Vigo | – |
-| 🔒 [kdrs-sok-vis](https://github.com/helgemonsenika/kdrs-sok-vis) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
+| 🔒 [sokvis-mal-qmpluss](https://github.com/helgemonsenika/sokvis-mal-qmpluss) | QMPluss, avvik | – |
+| 🔒 [sokvis-mal-vigo](https://github.com/helgemonsenika/sokvis-mal-vigo) | Vigo | – |
+| 🔒 [sokvis-skill](https://github.com/helgemonsenika/sokvis-skill) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
 
 ## SIARD
 
