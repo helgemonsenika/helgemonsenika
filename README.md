@@ -5,8 +5,8 @@ Repoer merket 🔒 er private. Ta kontakt for tilgang.
 
 ## Søk & Vis-maler
 
-Generelle maler for KDRS Søk & Vis, laget for å kunne brukes av alle arkivinstitusjoner. Hver mal har en
-demopakke med oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøres i egen installasjon.
+Generelle maler for KDRS Søk & Vis, laget for å kunne brukes av alle arkivinstitusjoner. Malene med
+demopakke har oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøres i egen installasjon.
 
 | Mal | System | Demopakke |
 |---|---|---|
@@ -14,12 +14,9 @@ demopakke med oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøre
 | 🔒 [sokvis-mal-familia](https://github.com/helgemonsenika/sokvis-mal-familia) | Visma Familia, barnevern | [demo-1](https://github.com/helgemonsenika/sokvis-mal-familia/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-compilo](https://github.com/helgemonsenika/sokvis-mal-compilo) | Compilo, kvalitetssystem | [demo-1](https://github.com/helgemonsenika/sokvis-mal-compilo/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-socio](https://github.com/helgemonsenika/sokvis-mal-socio) | Socio, sosialtjenesten i NAV | [demo-1](https://github.com/helgemonsenika/sokvis-mal-socio/releases/tag/demo-1) |
-
-Andre maler og hjelpemidler for Søk & Vis:
-
-- 🔒 [kdrs-rfk-qmpluss-avvik](https://github.com/helgemonsenika/kdrs-rfk-qmpluss-avvik) – mal for QMPluss avvik
-- 🔒 [kdrs-vigo](https://github.com/helgemonsenika/kdrs-vigo)
-- 🔒 [kdrs-sok-vis](https://github.com/helgemonsenika/kdrs-sok-vis) – hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen
+| 🔒 [kdrs-rfk-qmpluss-avvik](https://github.com/helgemonsenika/kdrs-rfk-qmpluss-avvik) | QMPluss, avvik | – |
+| 🔒 [kdrs-vigo](https://github.com/helgemonsenika/kdrs-vigo) | Vigo | – |
+| 🔒 [kdrs-sok-vis](https://github.com/helgemonsenika/kdrs-sok-vis) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
 
 ## SIARD
 
