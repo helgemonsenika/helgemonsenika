@@ -21,7 +21,7 @@ demopakke har oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøre
 ## SIARD
 
 - 🔒 [siard-beskriver](https://github.com/helgemonsenika/siard-beskriver) – lager arkivdokumentasjon automatisk fra SIARD-filer
-- 🔒 [siard2solr](https://github.com/helgemonsenika/siard2solr) – rask innlasting av SIARD 2.x til Solr (DBPTK og Søk & Vis)
+- 🔒 [siard2solr](https://github.com/helgemonsenika/siard2solr) – raskere import av SIARD 2.x til Solr (DBPTK og Søk & Vis) ved hjelp av parallellisering
 - 🔒 [rowversion-fjerner](https://github.com/helgemonsenika/rowversion-fjerner) – fjerner rowversion-kolonner fra en kopi av en SQL Server-base før SIARD-uttrekk
 - 🔒 [bifrost](https://github.com/helgemonsenika/bifrost) – mottak, kontroll og behandling av SIARD-uttrekk
 
