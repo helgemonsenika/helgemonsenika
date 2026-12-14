@@ -38,7 +38,7 @@ demopakke har oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøre
 - 🔒 [protokoll-ocr](https://github.com/helgemonsenika/protokoll-ocr) – OCR av skannede protokoller, med søk
 - 🔒 [navneliste-ocr](https://github.com/helgemonsenika/navneliste-ocr) – skannede navnelister i PDF til Excel-regneark
 - 🔒 [Microfiche_OCR](https://github.com/helgemonsenika/Microfiche_OCR) – OCR av mikrofiche
-- 🔒 [skannfix](https://github.com/helgemonsenika/skannfix) – rydder skannede PDF-er: blanke sider, rotasjon, skjevhet, kontrast og tekstlag
+- 🔒 [skannfix](https://github.com/helgemonsenika/skannfix) – rydder automatisk i skannede PDF-er: blanke sider, rotasjon, skjevhet, kontrast og tekstlag
 
 ## PDF og filer
 
