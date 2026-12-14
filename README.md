@@ -18,6 +18,7 @@ demopakke har oppdiktede data («Fjordvik kommune» eller åpne eksempelbaser) s
 | 🔒 [sokvis-mal-ppi](https://github.com/helgemonsenika/sokvis-mal-ppi) | PPI, PP-tjenesten (med tilgangsstyring) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-ppi/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-sakila](https://github.com/helgemonsenika/sokvis-mal-sakila) | Sakila, demobase for filmutleie (med tilgangsstyring) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-sakila/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-gerica](https://github.com/helgemonsenika/sokvis-mal-gerica) | Gerica, pleie og omsorg | [demo-1](https://github.com/helgemonsenika/sokvis-mal-gerica/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-visma-flyt-ppt](https://github.com/helgemonsenika/sokvis-mal-visma-flyt-ppt) | Visma Flyt PPT, PP-tjenesten | [demo-1](https://github.com/helgemonsenika/sokvis-mal-visma-flyt-ppt/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-qmpluss](https://github.com/helgemonsenika/sokvis-mal-qmpluss) | QMPluss, avvik | – |
 | 🔒 [sokvis-mal-vigo](https://github.com/helgemonsenika/sokvis-mal-vigo) | Vigo | – |
 | 🔒 [sokvis-skill](https://github.com/helgemonsenika/sokvis-skill) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
