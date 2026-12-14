@@ -32,7 +32,7 @@ Andre maler og hjelpemidler for Søk & Vis:
 
 - [data-workflow-manager](https://github.com/helgemonsenika/data-workflow-manager) – arbeidsflytverktøy og GUI for analyse, validering og behandling av Noark 5-uttrekk
 - 🔒 [noark-kontroll](https://github.com/helgemonsenika/noark-kontroll) – lokal kontroll av Noark-uttrekk med GUI
-- 🔒 [noark-xml-leser](https://github.com/helgemonsenika/noark-xml-leser) – søkeverktøy for Noark 3/4/5 XML-uttrekk
+- 🔒 [noark-xml-leser](https://github.com/helgemonsenika/noark-xml-leser) – søkeverktøy for alle Noark-uttrekk (3–5)
 - 🔒 [Noark_web_sok](https://github.com/helgemonsenika/Noark_web_sok) – nettløsning for søk i Noark-uttrekk
 
 ## OCR og skanning
@@ -47,6 +47,7 @@ Andre maler og hjelpemidler for Søk & Vis:
 
 - 🔒 [pdf-konverterer](https://github.com/helgemonsenika/pdf-konverterer) – konverterer Office, bilder, HTML og tekst til PDF/PDF-A i store mengder
 - 🔒 [pdf-deler](https://github.com/helgemonsenika/pdf-deler) – deler store PDF-er i mindre deler for e-post
+- 🔒 [dwg-flattenator](https://github.com/helgemonsenika/dwg-flattenator) – henter ut all informasjon fra en DWG-fil og lager PDF av så mange lag en vil
 - 🔒 [share-simulator](https://github.com/helgemonsenika/share-simulator) – simulerer nettverksshare lokalt på Windows 11
 - 🔒 [opplastingstest](https://github.com/helgemonsenika/opplastingstest) – måler opplastingshastighet til SMB-share
 
@@ -59,8 +60,6 @@ Andre maler og hjelpemidler for Søk & Vis:
 
 ## Annet
 
-- [IKA-Design-Manual-](https://github.com/helgemonsenika/IKA-Design-Manual-)
 - 🔒 [nb-arkiv-mcp](https://github.com/helgemonsenika/nb-arkiv-mcp)
 - 🔒 [omsorgsveilederen](https://github.com/helgemonsenika/omsorgsveilederen) – app for omsorgsveileder
-- 🔒 [dwg-flattenator](https://github.com/helgemonsenika/dwg-flattenator) – henter ut all informasjon fra en DWG-fil og lager PDF av så mange lag en vil
 - 🔒 [Parkering-stavanger](https://github.com/helgemonsenika/Parkering-stavanger) – parkeringshus med ledige plasser i Stavanger
