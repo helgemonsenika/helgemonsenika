@@ -1,0 +1,68 @@
+# Helge Monsen – IKA Rogaland
+
+Verktøy og maler for arkivuttrekk: SIARD, Noark, OCR og innsyn i KDRS Søk & Vis.
+Repoer merket 🔒 er private. Ta kontakt for tilgang.
+
+## Søk & Vis-maler
+
+Generelle maler for KDRS Søk & Vis, laget for å kunne brukes av alle arkivinstitusjoner. Hver mal har en
+demopakke med oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøres i egen installasjon.
+
+| Mal | System | Demopakke |
+|---|---|---|
+| 🔒 [sokvis-mal-systemx](https://github.com/helgemonsenika/sokvis-mal-systemx) | System X, journalsystem for bedriftshelsetjeneste | [demo-1](https://github.com/helgemonsenika/sokvis-mal-systemx/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-familia](https://github.com/helgemonsenika/sokvis-mal-familia) | Visma Familia, barnevern | [demo-1](https://github.com/helgemonsenika/sokvis-mal-familia/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-compilo](https://github.com/helgemonsenika/sokvis-mal-compilo) | Compilo, kvalitetssystem | [demo-1](https://github.com/helgemonsenika/sokvis-mal-compilo/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-socio](https://github.com/helgemonsenika/sokvis-mal-socio) | Socio, sosialtjenesten i NAV | [demo-1](https://github.com/helgemonsenika/sokvis-mal-socio/releases/tag/demo-1) |
+
+Andre maler og hjelpemidler for Søk & Vis:
+
+- 🔒 [kdrs-rfk-qmpluss-avvik](https://github.com/helgemonsenika/kdrs-rfk-qmpluss-avvik) – mal for QMPluss avvik
+- 🔒 [kdrs-vigo](https://github.com/helgemonsenika/kdrs-vigo)
+- 🔒 [kdrs-sok-vis](https://github.com/helgemonsenika/kdrs-sok-vis) – hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen
+
+## SIARD
+
+- 🔒 [siard-beskriver](https://github.com/helgemonsenika/siard-beskriver) – lager arkivdokumentasjon automatisk fra SIARD-filer
+- 🔒 [siard2solr](https://github.com/helgemonsenika/siard2solr) – rask innlasting av SIARD 2.x til Solr (DBPTK og Søk & Vis)
+- 🔒 [rowversion-fjerner](https://github.com/helgemonsenika/rowversion-fjerner) – fjerner rowversion-kolonner fra en kopi av en SQL Server-base før SIARD-uttrekk
+- 🔒 [bifrost](https://github.com/helgemonsenika/bifrost) – mottak, kontroll og behandling av SIARD-uttrekk
+
+## Noark
+
+- [data-workflow-manager](https://github.com/helgemonsenika/data-workflow-manager) – arbeidsflytverktøy og GUI for analyse, validering og behandling av Noark 5-uttrekk
+- 🔒 [noark-kontroll](https://github.com/helgemonsenika/noark-kontroll) – lokal kontroll av Noark-uttrekk med GUI
+- 🔒 [noark-xml-leser](https://github.com/helgemonsenika/noark-xml-leser) – søkeverktøy for Noark 3/4/5 XML-uttrekk
+- 🔒 [Noark_web_sok](https://github.com/helgemonsenika/Noark_web_sok) – nettløsning for søk i Noark-uttrekk
+
+## OCR og skanning
+
+- 🔒 [arkivocr](https://github.com/helgemonsenika/arkivocr) – OCR av skannede arkivmapper og kobling mot Noark 5-uttrekk
+- 🔒 [protokoll-ocr](https://github.com/helgemonsenika/protokoll-ocr) – OCR av skannede protokoller, med søk
+- 🔒 [navneliste-ocr](https://github.com/helgemonsenika/navneliste-ocr) – skannede navnelister i PDF til Excel-regneark
+- 🔒 [Microfiche_OCR](https://github.com/helgemonsenika/Microfiche_OCR) – OCR av mikrofiche
+- 🔒 [skannfix](https://github.com/helgemonsenika/skannfix) – rydder skannede PDF-er: blanke sider, rotasjon, skjevhet, kontrast og tekstlag
+
+## PDF og filer
+
+- 🔒 [pdf-konverterer](https://github.com/helgemonsenika/pdf-konverterer) – konverterer Office, bilder, HTML og tekst til PDF/PDF-A i store mengder
+- 🔒 [pdf-deler](https://github.com/helgemonsenika/pdf-deler) – deler store PDF-er i mindre deler for e-post
+- 🔒 [share-simulator](https://github.com/helgemonsenika/share-simulator) – simulerer nettverksshare lokalt på Windows 11
+- 🔒 [opplastingstest](https://github.com/helgemonsenika/opplastingstest) – måler opplastingshastighet til SMB-share
+
+## Søk og innsyn
+
+- 🔒 [arkivlister](https://github.com/helgemonsenika/arkivlister) og [arkivlister2](https://github.com/helgemonsenika/arkivlister2) – forside og søkesider for eldre sakarkiv
+- 🔒 [innsynsmottak](https://github.com/helgemonsenika/innsynsmottak)
+- 🔒 [ika-rogaland-lokal-web](https://github.com/helgemonsenika/ika-rogaland-lokal-web) – lokal web med søk mot arkiv-API-er
+- 🔒 [Arkivar](https://github.com/helgemonsenika/Arkivar) – søk mot API-et til Asta
+
+## Annet
+
+- [IKA-Design-Manual-](https://github.com/helgemonsenika/IKA-Design-Manual-)
+- 🔒 [nb-arkiv-mcp](https://github.com/helgemonsenika/nb-arkiv-mcp)
+- 🔒 [omsorgsveilederen](https://github.com/helgemonsenika/omsorgsveilederen) – app for omsorgsveileder
+- 🔒 [dwg-flattenator](https://github.com/helgemonsenika/dwg-flattenator)
+- 🔒 [Parkering-stavanger](https://github.com/helgemonsenika/Parkering-stavanger) – parkeringshus med ledige plasser i Stavanger
+- 🔒 [repos](https://github.com/helgemonsenika/repos)
+- 🔒 [SQL](https://github.com/helgemonsenika/SQL)
