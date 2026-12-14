@@ -6,7 +6,7 @@ Repoer merket 🔒 er private. Ta kontakt for tilgang.
 ## Søk & Vis-maler
 
 Generelle maler for KDRS Søk & Vis, laget for å kunne brukes av alle arkivinstitusjoner. Malene med
-demopakke har oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøres i egen installasjon.
+demopakke har oppdiktede data («Fjordvik kommune» eller åpne eksempelbaser) som kan pakkes ut og kjøres i egen installasjon.
 
 | Mal | System | Demopakke |
 |---|---|---|
@@ -14,6 +14,9 @@ demopakke har oppdiktede data («Fjordvik kommune») som kan pakkes ut og kjøre
 | 🔒 [sokvis-mal-familia](https://github.com/helgemonsenika/sokvis-mal-familia) | Visma Familia, barnevern | [demo-1](https://github.com/helgemonsenika/sokvis-mal-familia/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-compilo](https://github.com/helgemonsenika/sokvis-mal-compilo) | Compilo, kvalitetssystem | [demo-1](https://github.com/helgemonsenika/sokvis-mal-compilo/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-socio](https://github.com/helgemonsenika/sokvis-mal-socio) | Socio, sosialtjenesten i NAV | [demo-1](https://github.com/helgemonsenika/sokvis-mal-socio/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-extens](https://github.com/helgemonsenika/sokvis-mal-extens) | Extens, skoleadministrasjon for grunnskolen | [demo-1](https://github.com/helgemonsenika/sokvis-mal-extens/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-ppi](https://github.com/helgemonsenika/sokvis-mal-ppi) | PPI, PP-tjenesten (med tilgangsstyring) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-ppi/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-sakila](https://github.com/helgemonsenika/sokvis-mal-sakila) | Sakila, demobase for filmutleie (med tilgangsstyring) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-sakila/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-qmpluss](https://github.com/helgemonsenika/sokvis-mal-qmpluss) | QMPluss, avvik | – |
 | 🔒 [sokvis-mal-vigo](https://github.com/helgemonsenika/sokvis-mal-vigo) | Vigo | – |
 | 🔒 [sokvis-skill](https://github.com/helgemonsenika/sokvis-skill) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
