@@ -25,6 +25,7 @@ demopakke har oppdiktede data («Fjordvik kommune» eller åpne eksempelbaser) s
 | 🔒 [sokvis-mal-sats](https://github.com/helgemonsenika/sokvis-mal-sats) | SATS, videregående skole | [demo-1](https://github.com/helgemonsenika/sokvis-mal-sats/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-forum-sak](https://github.com/helgemonsenika/sokvis-mal-forum-sak) | Forum Sak, sak og arkiv (før Noark) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-forum-sak/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-symfoni](https://github.com/helgemonsenika/sokvis-mal-symfoni) | Cinet Symfoni, sakarkiv | [demo-1](https://github.com/helgemonsenika/sokvis-mal-symfoni/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-panorama](https://github.com/helgemonsenika/sokvis-mal-panorama) | Panorama, saks- og dokumentjournal | [demo-1](https://github.com/helgemonsenika/sokvis-mal-panorama/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-qmpluss](https://github.com/helgemonsenika/sokvis-mal-qmpluss) | QMPluss, avvik | – |
 | 🔒 [sokvis-mal-vigo](https://github.com/helgemonsenika/sokvis-mal-vigo) | Vigo | – |
 | 🔒 [sokvis-skill](https://github.com/helgemonsenika/sokvis-skill) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
