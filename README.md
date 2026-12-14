@@ -21,6 +21,7 @@ demopakke har oppdiktede data («Fjordvik kommune» eller åpne eksempelbaser) s
 | 🔒 [sokvis-mal-visma-flyt-ppt](https://github.com/helgemonsenika/sokvis-mal-visma-flyt-ppt) | Visma Flyt PPT, PP-tjenesten | [demo-1](https://github.com/helgemonsenika/sokvis-mal-visma-flyt-ppt/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-visma-flyktning](https://github.com/helgemonsenika/sokvis-mal-visma-flyktning) | Visma Flyktning og Voksenopplæring (FLYVO) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-visma-flyktning/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-plania](https://github.com/helgemonsenika/sokvis-mal-plania) | Plania, eiendom, drift og vedlikehold (FDV) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-plania/releases/tag/demo-1) |
+| 🔒 [sokvis-mal-gaia](https://github.com/helgemonsenika/sokvis-mal-gaia) | Gaia, bedriftshelsetjeneste (med tilgangsstyring per avdeling) | [demo-1](https://github.com/helgemonsenika/sokvis-mal-gaia/releases/tag/demo-1) |
 | 🔒 [sokvis-mal-qmpluss](https://github.com/helgemonsenika/sokvis-mal-qmpluss) | QMPluss, avvik | – |
 | 🔒 [sokvis-mal-vigo](https://github.com/helgemonsenika/sokvis-mal-vigo) | Vigo | – |
 | 🔒 [sokvis-skill](https://github.com/helgemonsenika/sokvis-skill) | Hjelpemiddel for å lage en Søk & Vis-løsning ut fra en beskrivelse av databasen | – |
