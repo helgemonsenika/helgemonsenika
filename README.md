@@ -54,7 +54,7 @@ Andre maler og hjelpemidler for Søk & Vis:
 
 - 🔒 [arkivlister](https://github.com/helgemonsenika/arkivlister) og [arkivlister2](https://github.com/helgemonsenika/arkivlister2) – forside og søkesider for eldre sakarkiv
 - 🔒 [innsynsmottak](https://github.com/helgemonsenika/innsynsmottak)
-- 🔒 [ika-rogaland-lokal-web](https://github.com/helgemonsenika/ika-rogaland-lokal-web) – lokal web med søk mot arkiv-API-er
+- 🔒 [ika-rogaland-lokal-web](https://github.com/helgemonsenika/ika-rogaland-lokal-web) – Arbeidsbenken: søk samtidig mot alle åpne kilder m.m.
 - 🔒 [Arkivar](https://github.com/helgemonsenika/Arkivar) – søk mot API-et til Asta
 
 ## Annet
