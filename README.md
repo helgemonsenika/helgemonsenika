@@ -64,5 +64,3 @@ Andre maler og hjelpemidler for Søk & Vis:
 - 🔒 [omsorgsveilederen](https://github.com/helgemonsenika/omsorgsveilederen) – app for omsorgsveileder
 - 🔒 [dwg-flattenator](https://github.com/helgemonsenika/dwg-flattenator) – henter ut all informasjon fra en DWG-fil og lager PDF av så mange lag en vil
 - 🔒 [Parkering-stavanger](https://github.com/helgemonsenika/Parkering-stavanger) – parkeringshus med ledige plasser i Stavanger
-- 🔒 [repos](https://github.com/helgemonsenika/repos)
-- 🔒 [SQL](https://github.com/helgemonsenika/SQL)
